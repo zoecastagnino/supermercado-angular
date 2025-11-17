@@ -1,0 +1,417 @@
+/* src/app/components/caja/caja.component.css */
+
+/* --- GENERALES DE PÁGINA --- */
+:host {
+    display: block;
+    background-color: #f0f2f5; 
+    padding: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* --- LOGIN PAGE --- */
+
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f2f5; 
+    padding: 20px;
+}
+
+.login-box {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-box h2 {
+    font-size: 1.8em;
+    color: #333;
+    margin-bottom: 25px;
+    border-bottom: none; 
+}
+
+.login-box .form-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.login-box label {
+    font-weight: 500;
+    color: #555;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.login-box input[type="text"], 
+.login-box input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #c0c0c0;
+    border-radius: 6px;
+    font-size: 1em;
+    background-color: #f7f7ff; 
+}
+
+.btn-login-primary {
+    width: 100%;
+    background-color: #8c8c8c;
+    color: white;
+    padding: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 1.1em;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.login-message {
+    color: #dc3545;
+    margin-top: 15px;
+}
+
+/* --- NAVBAR (Para la vista de caja) --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.logo {
+    font-size: 1.6em;
+    font-weight: 700;
+    color: #4e008c; 
+}
+
+.btn-nav {
+    background: none;
+    border: 1px solid #007bff;
+    color: #007bff;
+    padding: 8px 15px;
+    font-size: 0.9em;
+    margin-left: 10px;
+    transition: all 0.2s;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.btn-nav:hover {
+    background-color: #e6f0ff;
+}
+.btn-logout {
+    background-color: #dc3545;
+    color: white;
+    border-color: #dc3545;
+}
+
+/* --- RESUMEN DE VENTAS --- */
+.resumen-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.resumen-container h2 {
+    color: #28a745;
+    border-bottom: 2px solid #28a745;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.resumen-total {
+    font-size: 2em;
+    margin: 20px 0 30px;
+    text-align: center;
+    padding: 15px;
+    background-color: #d4edda;
+    border-radius: 8px;
+    color: #155724;
+    font-weight: bold;
+}
+
+.historial-ventas-list {
+    margin-top: 20px;
+    max-height: 400px;
+    overflow-y: auto;
+    text-align: left;
+    padding: 0 20px;
+}
+
+.historial-ventas-list h3 {
+    text-align: center;
+    color: #555;
+}
+
+.historial-ventas-list ul {
+    list-style: none;
+    padding: 0;
+}
+
+.historial-ventas-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px dashed #ddd;
+    font-size: 1.1em;
+}
+
+/* --- DISEÑO DE CAJA DE 2 PANELES --- */
+.caja-container {
+    display: flex;
+    max-width: 1400px;
+    margin: 0 auto;
+    gap: 20px;
+    height: 85vh;
+}
+
+.input-panel, .checkout-panel {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-panel {
+    flex: 1; 
+    position: relative;
+    min-width: 350px;
+}
+
+.checkout-panel {
+    flex: 2; 
+}
+
+h2 {
+    color: #1a2a3a;
+    font-size: 1.4em;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+/* --- Inputs y Búsqueda --- */
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input[type="text"], input[type="number"] {
+    flex-grow: 1;
+    padding: 12px;
+    border: 1px solid #c0c0c0;
+    border-radius: 6px;
+    font-size: 1em;
+}
+
+.input-search-container {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.search-results {
+    position: absolute;
+    width: 100%;
+    max-height: 300px;
+    overflow-y: auto;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-top: none;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    z-index: 50;
+    border-radius: 0 0 6px 6px;
+}
+
+.search-results li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.no-results {
+    padding: 10px;
+    color: #888;
+    text-align: center;
+}
+
+/* --- Botones --- */
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.2s, opacity 0.2s;
+}
+
+.btn-primary {
+    background-color: #28a745; 
+    color: white;
+}
+.btn-secondary {
+    background-color: #007bff; 
+    color: white;
+}
+.btn-clear {
+    background-color: #dc3545; 
+    color: white;
+    width: 100%;
+    margin-top: auto; 
+}
+.btn-full {
+    width: 100%;
+    margin-bottom: 15px;
+}
+.actions-panel {
+    margin-top: 20px;
+}
+
+/* --- Carrito y Resumen --- */
+
+.carrito-list-container {
+    flex-grow: 1;
+    overflow-y: auto;
+    padding: 0 10px;
+    margin-bottom: 20px;
+}
+
+.carrito-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.product-item {
+    display: grid;
+    grid-template-columns: 2fr auto auto; 
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 1.1em;
+}
+
+.quantity-input {
+    width: 50px;
+    text-align: center;
+    padding: 6px;
+    margin-right: 10px;
+}
+
+.remove-btn {
+    background-color: #f8d7da; 
+    color: #721c24; 
+    padding: 5px 8px;
+    font-size: 0.8em;
+    border-radius: 4px;
+}
+
+.item-subtotal {
+    font-size: 1.2em;
+    font-weight: 700;
+    color: #1a2a3a;
+    min-width: 100px;
+    text-align: right;
+}
+
+.resumen {
+    padding-top: 15px;
+    border-top: 2px solid #007bff; 
+}
+
+.resumen h3 {
+    display: flex;
+    justify-content: space-between;
+    font-size: 2.2em;
+    color: #dc3545; 
+    padding: 10px 0;
+    font-weight: 800;
+}
+
+.payment-options {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.payment-options button {
+    flex: 1;
+    padding: 15px;
+    font-size: 1.1em;
+}
+
+.vuelto-message {
+    text-align: center;
+    font-size: 1.4em;
+    padding: 12px;
+    background-color: #d4edda;
+    color: #155724;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-weight: 700;
+}
+
+.status-message {
+    text-align: center;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: #fff3cd;
+    border: 1px solid #ffeeba;
+    border-radius: 4px;
+    color: #856404;
+    font-weight: 500;
+}
+.error-message {
+    background-color: #f8d7da;
+    color: #721c24;
+    border-color: #f5c6cb;
+}
+
+/* --- Diálogo de Confirmación y Modales --- */
+
+.dialogo-overlay {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.7); display: flex; justify-content: center; align-items: center; z-index: 1000;
+}
+
+.dialogo-box {
+    background: white; padding: 40px; border-radius: 10px; box-shadow: 0 5px 25px rgba(0, 0, 0, 0.4); text-align: center; max-width: 450px;
+}
+
+.dialogo-total {
+    font-size: 1.6em; font-weight: 700; margin: 15px 0; color: #28a745;
+}
+
+.dialogo-opciones {
+    display: flex; gap: 20px; margin-top: 30px;
+}
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    width: 400px;
+    z-index: 1001; 
+}
+/* ... otros estilos de formulario ... */

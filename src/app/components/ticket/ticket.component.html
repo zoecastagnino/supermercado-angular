@@ -1,0 +1,35 @@
+<div class="ticket-container">
+  <h3>--- TICKET DE VENTA ---</h3>
+  <p class="store-name">SUPERMERCADO CAJA X</p>
+  <p class="datetime">{{ ticketData.fecha | date: 'dd/MM/yyyy HH:mm' }}</p>
+  
+  <div class="line-items">
+    <div class="item-header">
+        <span>Producto (Cant.)</span>
+        <span>Subtotal</span>
+    </div>
+    <div *ngFor="let item of ticketData.items" class="item-row">
+      <span>{{ item.nombre }} (x{{ item.cantidad }})</span>
+      <span>{{ (item.precio * item.cantidad) | currency: 'ARS' }}</span> 
+    </div>
+  </div>
+  
+  <div class="summary">
+    <div class="summary-row">
+        <p>TOTAL:</p> 
+        <p><strong>{{ ticketData.total | currency: 'ARS' }}</strong></p>
+    </div>
+    
+    <div class="summary-row">
+        <p>PAGO RECIBIDO:</p>
+        <p>{{ ticketData.pago | currency: 'ARS' }}</p>
+    </div>
+    
+    <div class="summary-row vuelto-row">
+        <p class="vuelto">VUELTO:</p>
+        <p class="vuelto"><strong>{{ ticketData.vuelto | currency: 'ARS' }}</strong></p>
+    </div>
+  </div>
+  
+  <p class="footer">¡GRACIAS POR SU COMPRA!</p>
+</div>
